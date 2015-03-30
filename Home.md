@@ -1,10 +1,12 @@
-Welcome to the sam wiki!
+Welcome to Sam wiki!
 
-There are few sections (branches) in this repository:
+There are few sections in this repository:
 
-Master: for sure is for the main project stuff, say mp3 player project, for example, is under processing.
+(1) mp3: stand for the mp3 player project.
 
-c-jp: for all practice coding with the book "C language in deep dissection", abbr. as c-jp for chinese PinYin.
-      all c codes arranged in chapter and section order, say, cjp4.4.4a.c means that the code is prepared for
+(2) c-deeply: for all practice coding with the book "C language in deep dissection".
+      all c codes arranged in chapter and section order, say, cd4.4.4a.c means that the code is prepared for
       chapter4 and section 4.4, "a" means the first code in this section. 
-may it have more sections, I will explain it later as needed.
+    may it have more sections, I will explain it later as needed.
+(3) motcache: 
+(4) C++Primer:stand for the book "C++ Primer"
